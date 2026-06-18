@@ -1,0 +1,7 @@
+{
+  "source_task_b": "Kawecki et al. 2021 MBE Fig 5B (published means, not replicate-level)",
+  "starvation_reduction_standard_diet_pct": 14,
+  "starvation_reduction_poor_diet_pct": 27,
+  "interpretation": "Selected lines improve Task A (larval malnutrition) but worsen Task B (adult starvation) \u2014 negative transfer",
+  "pitch": "Experimental evolution in Drosophila already demonstrates negative transfer: adaptation to larval malnutrition improves one fitness task while degrading another through shared genomic architecture \u2014 the same constraint that limits multi-task machine learning."
+}

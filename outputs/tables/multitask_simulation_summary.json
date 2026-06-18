@@ -1,0 +1,11 @@
+{
+  "model": "linear shared-weight toy (2 tasks, 6 runs)",
+  "shared_pearson_r": -0.798,
+  "separate_pearson_r": 0.739,
+  "empirical_targets": {
+    "task_a_gain_pct": 90.0,
+    "task_b_loss_standard_pct": 13.900000000000002,
+    "task_b_loss_poor_pct": 27.0
+  },
+  "interpretation": "Shared parameters produce negative cross-task correlation; separate parameters do not."
+}

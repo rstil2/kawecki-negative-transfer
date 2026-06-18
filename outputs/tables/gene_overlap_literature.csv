@@ -1,0 +1,4 @@
+comparison,shared_genes,pct_this_study,enrichment
+This study vs Hardy 2018,70,9,~3x chance
+This study vs Michalak 2019,70,9,~3x chance
+Hardy vs Michalak (both starvation),53,,reference

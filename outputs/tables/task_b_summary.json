@@ -1,0 +1,9 @@
+{
+  "source": "Kawecki_etal_MalnutritionGenomics_PhenotypingData.xlsx",
+  "n_records": 126,
+  "standard_diet_reduction_pct": 13.9,
+  "poor_diet_reduction_pct": 27.0,
+  "tradeoff_correlation_standard": -0.834,
+  "tradeoff_correlation_poor": -0.959,
+  "interpretation": "Selected populations: higher Task A, lower Task B \u2014 negative transfer"
+}

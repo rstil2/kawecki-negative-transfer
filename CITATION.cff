@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or derived tables, please cite the manuscript and underlying data sources."
+title: "Kawecki malnutrition–starvation trade-off reanalysis: evolution as negative transfer"
+version: 1.0.0
+date-released: 2026-06-18
+authors:
+  - family-names: Stillwell
+    given-names: R. Craig
+    email: craig.stillwell@gmail.com
+repository-code: "https://github.com/PLACEHOLDER/kawecki-negative-transfer"
+license: MIT
+keywords:
+  - experimental evolution
+  - negative transfer
+  - multi-task learning
+  - Drosophila
+  - fitness trade-off
+references:
+  - type: article
+    title: "The genomic architecture of adaptation to larval malnutrition points to a trade-off with adult starvation resistance in Drosophila"
+    authors:
+      - family-names: Kawecki
+        given-names: Tadeusz J.
+    year: 2021
+    doi: 10.1093/molbev/msab061
+  - type: generic
+    title: "Natural selection is empirical risk minimisation"
+    authors:
+      - family-names: Stillwell
+        given-names: R. Craig
+    year: 2026
+    doi: 10.21203/rs.3.rs-9848110/v1

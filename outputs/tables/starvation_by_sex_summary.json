@@ -1,0 +1,50 @@
+{
+  "regime_means_by_sex": [
+    {
+      "diet": "poor",
+      "sex": "female",
+      "control_h": 81.9,
+      "selected_h": 61.2,
+      "reduction_pct": 25.3
+    },
+    {
+      "diet": "poor",
+      "sex": "male",
+      "control_h": 65.5,
+      "selected_h": 46.5,
+      "reduction_pct": 29.0
+    },
+    {
+      "diet": "standard",
+      "sex": "female",
+      "control_h": 79.2,
+      "selected_h": 69.1,
+      "reduction_pct": 12.7
+    },
+    {
+      "diet": "standard",
+      "sex": "male",
+      "control_h": 65.0,
+      "selected_h": 55.0,
+      "reduction_pct": 15.3
+    }
+  ],
+  "tradeoff_by_sex": {
+    "standard_male": {
+      "n_populations": 12,
+      "pearson_r": -0.854
+    },
+    "standard_female": {
+      "n_populations": 12,
+      "pearson_r": -0.756
+    },
+    "poor_male": {
+      "n_populations": 9,
+      "pearson_r": -0.899
+    },
+    "poor_female": {
+      "n_populations": 9,
+      "pearson_r": -0.9
+    }
+  }
+}

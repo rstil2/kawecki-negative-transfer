@@ -1,0 +1,16 @@
+{
+  "control": {
+    "n_populations": 6,
+    "mean_dev_time": 13.254594044444444,
+    "sd_dev_time": 0.6620665517752309,
+    "mean_survival": 0.4283888888888889,
+    "sd_survival": 0.10049293630357102
+  },
+  "selected": {
+    "n_populations": 6,
+    "mean_dev_time": 12.897202820555556,
+    "sd_dev_time": 0.428042931288278,
+    "mean_survival": 0.5771666666666667,
+    "sd_survival": 0.0723371094764465
+  }
+}

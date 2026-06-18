@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env
+
+# Matplotlib cache
+.matplotlib/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large archives (download per data/README.md)
+data/raw/*.zip
+data/raw/dryad_page.html
+
+# Supplementary files not needed for analysis
+data/raw/msab061_supplementary/*.pdf
+data/raw/msab061_supplementary/Kawecki_etal_MalnutritionGenomics_SI_tables.xlsx
+
+# Scraped / extracted reference material
+data/extracted/
+data/external/
+
+# Internal working notes (manuscript markdown is tracked)
+notes/draft_v0.md
+notes/pitch.md
+notes/*.docx
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
