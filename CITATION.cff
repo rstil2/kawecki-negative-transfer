@@ -7,7 +7,7 @@ authors:
   - family-names: Stillwell
     given-names: R. Craig
     email: craig.stillwell@gmail.com
-repository-code: "https://github.com/PLACEHOLDER/kawecki-negative-transfer"
+repository-code: "https://github.com/rstil2/kawecki-negative-transfer"
 license: MIT
 keywords:
   - experimental evolution

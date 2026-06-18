@@ -29,7 +29,7 @@ This repository reproduces the population-level join of **Task A** (larval malnu
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/kawecki-negative-transfer.git
+git clone https://github.com/rstil2/kawecki-negative-transfer.git
 cd kawecki-negative-transfer
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
@@ -90,7 +90,7 @@ Draft: [`notes/draft_manuscript.md`](notes/draft_manuscript.md)
 
 If you use this code or derived tables, please cite:
 
-- Stillwell RC (2026). *Shared architecture, competing objectives…* [preprint DOI TBD]
+- Stillwell RC (2026). *Shared architecture, competing objectives…* Code: [github.com/rstil2/kawecki-negative-transfer](https://github.com/rstil2/kawecki-negative-transfer) (preprint DOI pending)
 - Stillwell RC (2026a). Natural selection is empirical risk minimisation. doi:[10.21203/rs.3.rs-9848110/v1](https://doi.org/10.21203/rs.3.rs-9848110/v1)
 - Kawecki TJ et al. (2021). doi:[10.1093/molbev/msab061](https://doi.org/10.1093/molbev/msab061)
 

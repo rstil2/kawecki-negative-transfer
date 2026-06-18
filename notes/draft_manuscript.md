@@ -275,7 +275,7 @@ Recognizing this parallel does not diminish the evolutionary explanation; it ext
 
 ## Data availability
 
-Task A phenotypes: Dryad [doi:10.5061/dryad.td3r1](https://doi.org/10.5061/dryad.td3r1) (Erkosar et al. 2018). Task B phenotypes: Kawecki et al. (2021) MBE supplementary file (`Kawecki_etal_MalnutritionGenomics_PhenotypingData.xlsx`). Genomic sequences: NCBI BioProject PRJNA515033. Reanalysis code, derived tables, and figure-generation scripts: GitHub repository [URL TBD]; archived release DOI [TBD].
+Task A phenotypes: Dryad [doi:10.5061/dryad.td3r1](https://doi.org/10.5061/dryad.td3r1) (Erkosar et al. 2018). Task B phenotypes: Kawecki et al. (2021) MBE supplementary file (`Kawecki_etal_MalnutritionGenomics_PhenotypingData.xlsx`). Genomic sequences: NCBI BioProject PRJNA515033. Reanalysis code, derived tables, and figure-generation scripts: [https://github.com/rstil2/kawecki-negative-transfer](https://github.com/rstil2/kawecki-negative-transfer); release [v1.0.0](https://github.com/rstil2/kawecki-negative-transfer/releases/tag/v1.0.0).
 
 ---
 
